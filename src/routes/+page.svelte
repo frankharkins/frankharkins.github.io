@@ -58,7 +58,7 @@
                     description: `I wrote and managed content for Qiskit's
                     online quantum computing textbook. During my time there, it
                     became one of the most popular and well-loved Qiskit
-                    products. I later worked on, IBM Quantum Learning, the
+                    products. I later worked on IBM Quantum Learning, the
                     textbook's spiritual successor.`,
                   },
                   {
