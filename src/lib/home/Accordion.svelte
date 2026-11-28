@@ -33,20 +33,13 @@
 </script>
 
 <button class="relative -m-px p-px hover:bg-title group block my-2 cursor-pointer" onclick={toggleExpanded}>
-    <div class="absolute -left-6">
-        {#if expanded}
-            =
-        {:else}
-            -
-        {/if}
-    </div>
         <div class="text-title group-hover:text-bg w-min">
-            <h2 class="font-bold">{title}</h2>
+            <h2 class="font-bold font-(family-name:--font-main)">{title}</h2>
         </div>
 </button>
 <div
     class={clsx(
-        "py-0 transition-all duration-500 motion-reduce:duration-0 ease-out max-h-0 overflow-hidden",
+        "py-0 pr-2 transition-all duration-500 motion-reduce:duration-0 ease-out max-h-0 overflow-hidden",
     )}
     style={ expanded ? `max-height: ${contentsHeightPx}px` : "" }
 >

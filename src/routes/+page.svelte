@@ -28,14 +28,16 @@
     {/if}
 </svelte:head>
 
-<div class="max-w-5xl mx-auto" data-theme={theme}>
-    <div class="relative max-w-2xl m-12 sm:m-18">
-        <ThemeSelector bind:theme={theme} className="absolute right-0 top-0"/>
-        <h1 class="font-bold text-title mb-2">Frank Harkins</h1>
+<div class="max-w-5xl mx-auto text-title" data-theme={theme}>
+    <div class="relative max-w-2xl m-8 sm:m-18">
+        <ThemeSelector bind:theme={theme} className="absolute right-0 top-1"/>
+        <div class="pb-8 border-b-[3px] border-(--color-body)">
+          <h1 class="font-bold font-(family-name:--font-main) text-2xl mb-2">Frank Harkins</h1>
 
-        <p>
-            Software developer
-        </p>
+          <p>
+              Software developer
+          </p>
+        </div>
 
         <div class="mt-8">
             <Accordion title="Experience" ordered={true}>

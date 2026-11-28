@@ -13,8 +13,8 @@
 
 </script>
 
-<Li className="my-8 list-none" index={index}>
-    <h3 class="text-title mb-1">{title}</h3>
+<Li className="my-4 p-6 pl-6 list-none border border-body shadow-[9px_9px_var(--color-muted)]" index={index}>
+    <h3 class="text-title mb-1 font-bold font-(family-name:--font-main) text-sm">{title}</h3>
 
     <div class="mb-1">
         {description}

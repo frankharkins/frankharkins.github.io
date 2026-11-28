@@ -1,8 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Karla&family=Source+Code+Pro:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&family=Josefin+Sans:ital,wght@0,700;1,700&display=swap');
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
 :root {
+    --font-main: "Josefin Sans", sans-serif;
+    --font-prose: "Goudy Bookletter 1911", serif;
 
     --color-white: #ecf2f8;
     --color-grey-01: #d8dee4;
@@ -18,7 +20,7 @@
 
     --color-title: var(--color-black);
     --color-bg: var(--color-white);
-    --color-body: var(--color-grey-04);
+    --color-body: var(--color-black);
     --color-muted: var(--color-grey-02);
     --color-muted-extra: var(--color-grey-01);
     --color-link: var(--color-blue);
@@ -30,7 +32,6 @@
         background-color: var(--color-black);
     }
 
-    color: var(--color-body);
     transition: all 0.1s ease-in-out;
 
     [data-theme="Dark"] {
@@ -57,12 +58,9 @@
         }
     }
 
-    font-family: "Source Code Pro", "sans-serif";
-    line-height: 20px;
-    @media (max-width: 640px) {
-        font-size: 15px;
-        line-height: 18px;
-    }
+    font-family: var(--font-prose), "sans-serif";
+    color: var(--color-body);
+    font-size: 18px;
 }
 
 @keyframes fade-in-anim {
